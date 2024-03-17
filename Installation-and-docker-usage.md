@@ -1,8 +1,9 @@
 # Docker container 
 ## Description 
 The docker container contains: 
-    - 2 ROS workspaces:  
+    - 2 ROS workspaces:
          - /root/jango_ws: with [jango_src](https://github.com/uoft-cs-robotics/jango/tree/master/jango_src) source folders. These ROS packages are also present in the real robot, and it's useful for us to run Moveit and Rviz with the robot's meshes(from [tor42_ridgeback_description](https://github.com/uoft-cs-robotics/jango/tree/master/jango_src/tor42_ridgeback/tor42_ridgeback_description/urdf)) for motion planning from a remote computer. 
+
          - /root/aotm_ws: with [atom_src](https://github.com/uoft-cs-robotics/jango/tree/master/atom_src)source folders. This includes a preconfigured [ATOM](https://github.com/lardemua/atom) ROS package for calibrating extrinsic between Jango's many sensors. Check out wiki page on this to follow the steps required to use the ATOM framework. 
 
 
