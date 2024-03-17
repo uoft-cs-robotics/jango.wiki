@@ -1,0 +1,4 @@
+- how to power the system and use it? 
+- how to shutdown?
+     - Kinova robot arms do not have mechanical locks to hold them in place when powered off. They would fall due to gravity but slowly due to damping in their joints. 
+     - Perhaps we should add a rest state and then power-off?
