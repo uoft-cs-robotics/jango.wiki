@@ -5,7 +5,7 @@ The docker container contains2 ROS workspaces:
 - /root/aotm_ws: with [atom_src](https://github.com/uoft-cs-robotics/jango/tree/master/atom_src) source folders. This includes a preconfigured [ATOM](https://github.com/lardemua/atom) ROS package for calibrating extrinsic between Jango's many sensors. Check out wiki page on this to follow the steps required to use the ATOM framework. 
 
 
-##Usage 
+## Usage 
 
 The instructions below are tested for Ubuntu 20.04
 Clone the repository 
