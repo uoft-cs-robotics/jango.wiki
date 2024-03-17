@@ -1,0 +1,1 @@
+how to build the docker environment and use it. 
